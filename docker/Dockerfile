@@ -12,9 +12,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 RUN mkdir -p /opt/app
 
-COPY app.js /opt/app/app.js
-COPY generate_flags.py /opt/generate_flags.py
-COPY entrypoint.sh /opt/entrypoint.sh
+COPY docker/app.js /opt/app/app.js
+COPY docker/generate_flags.py /opt/generate_flags.py
+COPY docker/entrypoint.sh /opt/entrypoint.sh
 RUN chmod +x /opt/entrypoint.sh
 
 EXPOSE 22 5000
