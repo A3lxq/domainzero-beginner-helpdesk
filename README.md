@@ -15,6 +15,10 @@ bug class as several real npm-package CVEs, not a contrived stand-in),
 leaking a second credential, SSH foothold, and a sudo/GTFOBins (`vi`)
 privilege escalation. 10 real flags, no decoys.
 
+> "GHOST-0 was never closed. Whoever opened that ticket thought it was
+> one account. It wasn't." — see [`STORY.md`](STORY.md) for the full
+> case file.
+
 ## Running it
 
 This box is built and provisioned per-team by
@@ -31,3 +35,7 @@ docker build -t ctf-boxes/domainzero-beginner-helpdesk:latest .
 docker run -d -e CTF_SECRET=<any-string> -p 22:22 -p 5000:5000 \
     ctf-boxes/domainzero-beginner-helpdesk:latest
 ```
+
+## More
+
+- [`STORY.md`](STORY.md) — the in-universe case file
